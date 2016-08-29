@@ -16,3 +16,5 @@
     * Sensores
       * [GPS Neo 6m](https://github.com/UnbDroid/Robocore2016/wiki/GPS-NEO6m)
       * [IMU - GY 80](https://github.com/UnbDroid/Robocore2016/wiki/IMU-GY80)
+* Open
+ * IEEE Open - 2016
