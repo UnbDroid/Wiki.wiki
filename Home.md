@@ -28,6 +28,7 @@ A missão não é refazer os tutoriais, mas coletar os links confiáveis, expô-
 [Simulacao_page]: https://github.com/UnbDroid/Wiki/wiki/Simulacao
 [Modelagem3D_page]: https://github.com/UnbDroid/Wiki/wiki/Modelagem3D
 [Impressao3D_page]: https://github.com/UnbDroid/Wiki/wiki/Impressao3D
+[Fresadora_page]: https://github.com/UnbDroid/Wiki/wiki/Fresadora
 [ProjetoPCB_page]: https://github.com/UnbDroid/Wiki/wiki/ProjetoPCB
 [FabricacaoPCB_page]: https://github.com/UnbDroid/Wiki/wiki/FabricacaoPCB
 [Linux_page]: https://github.com/UnbDroid/Wiki/wiki/Linux
