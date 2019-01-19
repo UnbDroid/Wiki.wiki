@@ -3,27 +3,35 @@
 Esse repositório tem guias e links para tutoriais de terceiros.
 A missão não é refazer os tutoriais, mas coletar os links confiáveis, expô-los e comentar cada link e sua utilidade.
 
-* [X] [Photoshop][Photoshop_page]
-* [X] [Ilustrator][Ilustrator_page]
-* [ ] [Soldagem Eletrônica][Soldagem_page]
-* [ ] [Simulação de Circuitos][Simulacao_page]
-* [X] [Modelagem 3D][Modelagem3D_page]
-* [ ] [Impressão 3D][Impressao3D_page]
-* [ ] [Fresadora][Fresadora_page]
-* [ ] [Projeto PCB][ProjetoPCB_page]
-* [ ] [Fabricação PCB][FabricacaoPCB_page]
-* [ ] [Linux][Linux_page]
-* [X] [OpenCV][OpenCV_page]
-* [ ] [Arduino][Arduino_page]
-* [ ] [Raspberry Pi][RaspberryPI_page]
-* [ ] [BeagleBone][BeagleBone_page]
-* [ ] [ROS][ROS_page]
-* [ ] [V-REP][VREP_page]
+* Comunicação
+  * [X] [Photoshop][Photoshop_page]
+  * [X] [Illustrator][Illustrator_page]
+  * [ ] [Fotografia][Fotografia_page]
+  * [ ] [Filmagem][Filmagem_page]
+* Circuitos e placas
+  * [ ] [Simulação de Circuitos][Simulacao_page]
+  * [ ] [Projeto PCB][ProjetoPCB_page]
+  * [X] [Fabricação PCB][FabricacaoPCB_page]
+  * [ ] [Soldagem Eletrônica][Soldagem_page]
+* Mecânicos
+  * [X] [Modelagem 3D][Modelagem3D_page]
+  * [ ] [Impressão 3D][Impressao3D_page]
+  * [ ] [Fresadora][Fresadora_page]
+* Programação
+  * [ ] [Linux][Linux_page]
+  * [X] [OpenCV][OpenCV_page]
+  * [ ] [Arduino][Arduino_page]
+  * [ ] [Raspberry Pi][RaspberryPI_page]
+  * [ ] [BeagleBone][BeagleBone_page]
+  * [ ] [ROS][ROS_page]
+  * [ ] [V-REP][VREP_page]
 
 
 
 [Photoshop_page]: https://github.com/UnbDroid/Wiki/wiki/Photoshop
-[Ilustrator_page]: https://github.com/UnbDroid/Wiki/wiki/Ilustrator
+[Illustrator_page]: https://github.com/UnbDroid/Wiki/wiki/Illustrator
+[Fotografia_page]: https://github.com/UnbDroid/Wiki/wiki/Fotografia
+[Filmagem_page]: https://github.com/UnbDroid/Wiki/wiki/Filmagem
 [Soldagem_page]: https://github.com/UnbDroid/Wiki/wiki/Soldagem
 [Simulacao_page]: https://github.com/UnbDroid/Wiki/wiki/Simulacao
 [Modelagem3D_page]: https://github.com/UnbDroid/Wiki/wiki/Modelagem3D
