@@ -1,20 +1,36 @@
-# Bem vindo a Wiki da Equipe Droid!
+# Bem vindo a Wiki da Equipe DROID!
 
-## Index
-* Tutoriais
- * [[Instalando o OpenCV|Instalando o OpenCV]]
-* Festo
- * [Festo 2016](https://github.com/UnbDroid/Festo2016/wiki)
-   * Iniciando
-     * [Começando e configurando](https://github.com/UnbDroid/Festo2016/wiki/Come%C3%A7ando-e-configurando)
-      * [Rodando os programas](https://github.com/UnbDroid/Festo2016/wiki/Rodando-os-programas)
-    * Comunicação
-      * [Acesso Remoto](https://github.com/UnbDroid/Festo2016/wiki/Acesso-Remoto)
-* Robocore
- * [Winter Challenge 2016](https://github.com/UnbDroid/Robocore2016/wiki)
-   * [Documentação](https://github.com/UnbDroid/Robocore2016/wiki/Documenta%C3%A7%C3%A3o-Bruce) 
-    * Sensores
-      * [GPS Neo 6m](https://github.com/UnbDroid/Robocore2016/wiki/GPS-NEO6m)
-      * [IMU - GY 80](https://github.com/UnbDroid/Robocore2016/wiki/IMU-GY80)
-* Open
- * IEEE Open - 2016
+* [X] [Photoshop](Photoshop_page)
+* [X] [Ilustrator](Ilustrator_page)
+* [ ] [Soldagem Eletrônica](Soldagem_page)
+* [ ] [Simulação de Circuitos](Simulacao_page)
+* [X] [Modelagem 3D](Modelagem3D_page)
+* [ ] [Impressão 3D](Impressao3D_page)
+* [ ] [Fresadora](Fresadora_page)
+* [ ] [Projeto PCB](ProjetoPCB_page)
+* [ ] [Fabricação PCB](FabricacaoPCB_page)
+* [ ] [Linux](Linux_page)
+* [X] [OpenCV](OpenCV_page)
+* [ ] [Arduino](Arduino_page)
+* [ ] [Raspberry Pi](RaspberryPI_page)
+* [ ] [BeagleBone](BeagleBone_page)
+* [ ] [ROS](ROS_page)
+* [ ] [V-REP](VREP_page)
+
+
+
+[Photoshop_page]: https://github.com/UnbDroid/Wiki/wiki/Photoshop
+[Ilustrator_page]: https://github.com/UnbDroid/Wiki/wiki/Ilustrator
+[Soldagem_page]: https://github.com/UnbDroid/Wiki/wiki/Soldagem
+[Simulacao_page]: https://github.com/UnbDroid/Wiki/wiki/Simulacao
+[Modelagem3D_page]: https://github.com/UnbDroid/Wiki/wiki/Modelagem3D
+[Impressao3D_page]: https://github.com/UnbDroid/Wiki/wiki/Impressao3D
+[ProjetoPCB_page]: https://github.com/UnbDroid/Wiki/wiki/ProjetoPCB
+[FabricacaoPCB_page]: https://github.com/UnbDroid/Wiki/wiki/FabricacaoPCB
+[Linux_page]: https://github.com/UnbDroid/Wiki/wiki/Linux
+[OpenCV_page]: https://github.com/UnbDroid/Wiki/wiki/OpenCV
+[Arduino_page]: https://github.com/UnbDroid/Wiki/wiki/Arduino
+[RaspberryPI_page]: https://github.com/UnbDroid/Wiki/wiki/RaspberryPi
+[BeagleBone_page]: https://github.com/UnbDroid/Wiki/wiki/BeagleBone
+[ROS_page]: https://github.com/UnbDroid/Wiki/wiki/ROS
+[VREP_page]: https://github.com/UnbDroid/Wiki/wiki/VREP
