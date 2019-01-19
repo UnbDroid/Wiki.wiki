@@ -1,21 +1,24 @@
 # Bem vindo a Wiki da Equipe DROID!
 
-* [X] [Photoshop](Photoshop_page)
-* [X] [Ilustrator](Ilustrator_page)
-* [ ] [Soldagem Eletrônica](Soldagem_page)
-* [ ] [Simulação de Circuitos](Simulacao_page)
-* [X] [Modelagem 3D](Modelagem3D_page)
-* [ ] [Impressão 3D](Impressao3D_page)
-* [ ] [Fresadora](Fresadora_page)
-* [ ] [Projeto PCB](ProjetoPCB_page)
-* [ ] [Fabricação PCB](FabricacaoPCB_page)
-* [ ] [Linux](Linux_page)
-* [X] [OpenCV](OpenCV_page)
-* [ ] [Arduino](Arduino_page)
-* [ ] [Raspberry Pi](RaspberryPI_page)
-* [ ] [BeagleBone](BeagleBone_page)
-* [ ] [ROS](ROS_page)
-* [ ] [V-REP](VREP_page)
+Esse repositório tem guias e links para tutoriais de terceiros.
+A missão não é refazer os tutoriais, mas coletar os links confiáveis, expô-los e comentar cada link e sua utilidade.
+
+* [X] [Photoshop][Photoshop_page]
+* [X] [Ilustrator][Ilustrator_page]
+* [ ] [Soldagem Eletrônica][Soldagem_page]
+* [ ] [Simulação de Circuitos][Simulacao_page]
+* [X] [Modelagem 3D][Modelagem3D_page]
+* [ ] [Impressão 3D][Impressao3D_page]
+* [ ] [Fresadora][Fresadora_page]
+* [ ] [Projeto PCB][ProjetoPCB_page]
+* [ ] [Fabricação PCB][FabricacaoPCB_page]
+* [ ] [Linux][Linux_page]
+* [X] [OpenCV][OpenCV_page]
+* [ ] [Arduino][Arduino_page]
+* [ ] [Raspberry Pi][RaspberryPI_page]
+* [ ] [BeagleBone][BeagleBone_page]
+* [ ] [ROS][ROS_page]
+* [ ] [V-REP][VREP_page]
 
 
 
