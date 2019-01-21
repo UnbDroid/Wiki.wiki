@@ -15,16 +15,22 @@ A missão não é refazer os tutoriais, mas coletar os links confiáveis, expô-
   * [ ] [Soldagem Eletrônica][Soldagem_page]
 * Mecânicos
   * [X] [Modelagem 3D][Modelagem3D_page]
-  * [ ] [Impressão 3D][Impressao3D_page]
+  * [X] [Impressão 3D][Impressao3D_page]
   * [ ] [Fresadora][Fresadora_page]
 * Programação
   * [ ] [Linux][Linux_page]
   * [X] [OpenCV][OpenCV_page]
-  * [ ] [Arduino][Arduino_page]
+  * [X] [Arduino][Arduino_page]
   * [ ] [Raspberry Pi][RaspberryPI_page]
   * [ ] [BeagleBone][BeagleBone_page]
   * [ ] [ROS][ROS_page]
   * [ ] [V-REP][VREP_page]
+* Diversos
+  * [ ] Sensor US
+  * [ ] Sensor de cor
+  * [ ] IMU
+  * [ ] Toque
+  * [ ] Sensor de infravermelho
 
 
 
