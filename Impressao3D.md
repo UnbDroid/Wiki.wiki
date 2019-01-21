@@ -27,6 +27,7 @@ Acesse o Drive da DROID na seguinte pasta:
 Dentro dessa pasta, baixe o arquivo ```Printrun.zip```.
 
 #### Slic3r
+Slic3r é um programa que converte o formato ```STL``` para o formato ```GCODE```. Ou seja, faz a mesma coisa o ```Simplify3D```
 
 Baixe também o software Slic3r da Prusa3D através do link: [Prusa3D Downloads][prusa3ddownloads_page]
 
