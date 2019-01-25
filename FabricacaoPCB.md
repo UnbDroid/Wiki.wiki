@@ -52,7 +52,7 @@ A maneira que utilizaremos aqui será através da tinta fotossensível. Para nã
 [usinagempcb_page]: https://youtu.be/v0zQjpMuOWc
 [termotransferencia_page]: https://youtu.be/473tNF0c3W4
 [fotossensivel_page]: https://youtu.be/NtVEvFsT46I
-[acetona_page]: https://github.com/UnbDroid/Open2018/wiki/Fabrica%C3%A7%C3%A3o-PCB's
+[acetona_page]: https://youtu.be/NBNUdk_jhZE
 [caneta_page]: https://youtu.be/NuwCG_rCyM4
 [metalizar_page]: https://youtu.be/9uXMydxALUs
 [galvanizar_page]: https://youtu.be/G5443VNpfds
