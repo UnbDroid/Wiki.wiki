@@ -25,12 +25,13 @@ A missão não é refazer os tutoriais, mas coletar os links confiáveis, expô-
   * [ ] [BeagleBone][BeagleBone_page]
   * [ ] [ROS][ROS_page]
   * [ ] [V-REP][VREP_page]
-* Diversos
+* Drivers e módulos
   * [ ] Sensor US
   * [ ] Sensor de cor
   * [ ] IMU
   * [ ] Toque
   * [ ] Sensor de infravermelho
+  * [X] [Driver de motor de passo][driver_stepmotor_page]
 
 
 
@@ -52,3 +53,5 @@ A missão não é refazer os tutoriais, mas coletar os links confiáveis, expô-
 [BeagleBone_page]: https://github.com/UnbDroid/Wiki/wiki/BeagleBone
 [ROS_page]: https://github.com/UnbDroid/Wiki/wiki/ROS
 [VREP_page]: https://github.com/UnbDroid/Wiki/wiki/VREP
+
+[driver_stepmotor_page]: https://github.com/UnbDroid/Wiki/wiki/MotorDePassoDriver
