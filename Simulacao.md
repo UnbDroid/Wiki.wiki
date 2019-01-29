@@ -6,4 +6,4 @@ Segue abaixo um software utilizado para simulação.
 
 * [X] [LTspice][ltspice_page]
 
-[ltspice_page]: https://github.com/UnbDroid/Wiki/wiki/Solidworks
+[ltspice_page]: https://github.com/UnbDroid/Wiki/wiki/ltspice
