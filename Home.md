@@ -9,7 +9,7 @@ A missão não é refazer os tutoriais, mas coletar os links confiáveis, expô-
   * [ ] [Fotografia][Fotografia_page]
   * [ ] [Filmagem][Filmagem_page]
 * Circuitos e placas
-  * [ ] [Simulação de Circuitos][Simulacao_page]
+  * [X] [Simulação de Circuitos][Simulacao_page]
   * [ ] [Projeto PCB][ProjetoPCB_page]
   * [X] [Fabricação PCB][FabricacaoPCB_page]
   * [ ] [Soldagem Eletrônica][Soldagem_page]
