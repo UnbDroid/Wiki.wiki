@@ -11,8 +11,11 @@ Existe uma disciplina na [Universidade de Brasília][unb_page] chamada [Princíp
 #### Link oficiais
 
 [Pagina oficial][officialopencv_page]
+
 [Repositório Git][repository_page]
+
 [Git wiki][gitwiki_page]
+
 [Documentação][documentation_page]
 
 #### Link de projetos com OpenCV
