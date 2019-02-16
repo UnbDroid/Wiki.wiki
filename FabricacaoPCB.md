@@ -40,14 +40,18 @@ Existem diversas maneiras de fazer PCBs, com suas vantagens e desvantagens:
 A maneira que utilizaremos aqui será através da tinta fotossensível. Para não repetir conteúdo, veja o vídeo que está no link do método ```Tinta fotossensível```
 
 
+
 ## Links interessantes
+
+Existem outros links interessantes de serem vistos, caso tenha interesse:
 
 * [Como fazem as placas profissionalmente][profissional_page]
 * [Como fazer a metalização de furos][metalizar_page]
 * [Galvanização de placa com estanho][galvanizar_page]
 * [Agitador mecânico para placas][agitador_page]
-* [Recuperação da solução de percloreto de ferro][recuperar_page]
 * [Dissolução do percloreto de Ferro][dissolucaopercloreto_page]
+* [Recuperação da solução de percloreto de ferro][recuperar_page]
+
 
 
 [pcbcaseira_logo]: http://microcontrolado.com/wp-content/uploads/2013/04/fabrica%C3%A7%C3%A3o-PCI.png
@@ -61,3 +65,4 @@ A maneira que utilizaremos aqui será através da tinta fotossensível. Para nã
 [agitador_page]: https://youtu.be/08XLdJwHHE0
 [recuperar_page]: https://www.altanatubes.com.br/webstore/?c=313&t=Recuperando-percloreto-de-ferro-usado
 [dissolucaopercloreto_page]: https://youtu.be/dycCK0E1gYo
+[profissional_page]: https://youtu.be/_GVk_hEMjzs
