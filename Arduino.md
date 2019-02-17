@@ -56,6 +56,8 @@ Abra o exemplo "_Blink_".
 
 # Leitura e Escrita
 
+## Manipulação de portas _bitwise_
+
 ## Monitor Serial
 
 ## Resistores de push-up e push-down
