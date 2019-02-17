@@ -13,6 +13,7 @@ Já existem diversos tutoriais no youtube e na internet ensinando a utilizar o S
 * [Rodrigo Chiozzini][rodrigo_youtube]
 * [Solidworks Tutorial Channel][solidworks_youtube]
 
+### **NÃO ESQUEÇA O MOUSE!**
 
 ***
 
