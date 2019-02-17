@@ -82,6 +82,10 @@ Um exemplo diário é jogar agua em uma panela quente, conforme mostra o vídeo 
 Mas porque utilizarmos **350 ºC** se a temperatura de fusão do estanho é perto de **190 ºC**?
 
 
+Existe o problema de que o componente pode ser danificado exposto por muito tempo à altas temperaturas.
+
+[Falhas em componentes eletrônicos][falha_componentes_page]
+
 ***
 
 
@@ -164,6 +168,8 @@ Todo o processo de soldagem pode ser feito manualmente, e pra hobbistas geralmen
 [reflow_page]: https://youtu.be/LCmia0Wsmqg
 
 [lead_free_page]: https://youtu.be/_f7-5c2B5YY
+
+[falha_componentes_page]: https://eletronicaqui.com/2018/08/componente-eletronico/?fbclid=IwAR0aYiYKnpV-basVvhhvyVqm8tHiZzsj-Mph9jXZHhEdI5bwg_BXx_U-88c
 
 [fluxo_solda_img]: https://www.pares.com.br/2319-large_default/pasta-para-solda-110g.jpg
 [pasta_solda_img]: https://www.clubedohardware.com.br/applications/core/interface/imageproxy/imageproxy.php?img=http%3A%2F%2Fstore.curiousinventor.com%2Fmedia%2Fimages%2Fguides%2Fsmt%2Fpaste_30x2.jpg%3F1248413484&key=b48b166cd7ff6b835cef12d994549c592ea91829ee84c8167b00d0268a0602c8
