@@ -60,15 +60,7 @@ Já existem diversos tutoriais no youtube e na internet ensinando a utilizar o S
 * Espelhamento - Plano de espelho
 * Padrões
 
-## Superficies
-
-## Placas de metal
-
-## Desenho técnico
-
-## Renderização
-
-## Assembly
+## Assembly (Montagem)
 
 * Inclusão de objetos **part**
 * Relações entre objetos, **mates**
@@ -76,6 +68,13 @@ Já existem diversos tutoriais no youtube e na internet ensinando a utilizar o S
 * Boa arquitetura de mates
 * Assembly de Assemblies
 
+## Superficies
+
+## Placas de metal
+
+## Desenho técnico
+
+## Renderização
 
 [official_page]: https://www.solidworks.com/pt-br
 [leandro_youtube]: https://www.youtube.com/watch?v=vi2EbsEX1iM&list=PLQuvdQqxEofza-a3-53KOXe0ISAPELXAY
