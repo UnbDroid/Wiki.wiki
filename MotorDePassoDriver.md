@@ -6,14 +6,29 @@ Motores de passo puxam muita corrente e às vezes não é possível que essa cor
 
 É possível fazer o controle através de ponte H, mas o código fica bem mais complexo visto que o trabalho que um driver específico faria, devermos fazer à mão no código do arduino.
 
-# Tipos e características de motor de passo
+# Motores
 
-Existem diferentes tipos de motor de passo. Suas especificações consistem principalmente apenas no torque que tais motores fornecem.
+Existem diferentes tipos de motor de passo. Suas especificações consistem principalmente no torque que tais motores fornecem.
 
-No [site da Robocore][Robocore_NEMA_page] você pode encontrar diversos motores de passo, a mais comum denominação é o NEMA. O nome NEMA significa National Electrical Manufacturers Association. Logicamente você pode encontrar mais procurando na internet.
+O funcionamento do motor de passo pode ser visto nesse link: [Motor de Passo - Como Funciona][funciona_motor_youtube]
 
 
 
+Exemplos de motores são mostrados abaixo
+
+## 28BYJ-48 - [datasheet](https://img.filipeflop.com/files/download/Datasheet_28BYJ-48.pdf)
+
+<img width="350" alt="A4988" src="https://cdn.awsli.com.br/600x450/19/19903/produto/17213332/b03bd3d1f5.jpg">
+
+## Série PMX
+
+<img width="500" alt="A4988" src="https://www.kollmorgen.com/sites/default/files/PMX_Stepper_lg_0.png">
+
+## Série NEMA
+
+![](https://a.pololu-files.com/picture/0J4511.600.jpg?bbe10f56dcfa8d58f2cce527dd1f1b13)
+
+No [site da Robocore][Robocore_NEMA_page] você pode encontrar diversos motores de passo do tipo NEMA. O nome NEMA significa National Electrical Manufacturers Association.
 
 
 # Tipos de Driver
@@ -25,6 +40,19 @@ No [site da Robocore][Robocore_NEMA_page] você pode encontrar diversos motores 
 Veja o vídeo explicando o funcionamento principal da ponte H, video teórico: [Video][ponteH_youtubepage]
 
 Tem também a página da FilipeFlop que ensina como utilizar a ponte H: [Tutorial][ponteH_tutorialpage]
+
+## ULN2003
+
+<img width="350" alt="A4988" src="https://www.soldafria.com.br/image/cache/catalog/arduino/p6-modulo-driver-de-motor-de-passo-500ma-por-fase-para-arduino--500x500-product_popup.jpg">
+<img width="350" alt="A4988" src="https://hallroad.org/images/detailed/11/ULN2003_Stepper_Motor_Driver_in_pakistan_uln2003_module.jpg">
+
+Datasheet do componente: [Datasheet](http://www.ti.com/lit/ds/symlink/uln2003a.pdf)
+
+Tutorial de como utilizar esse drive: [Tutorial](https://www.filipeflop.com/blog/controlando-um-motor-de-passo-5v-com-arduino/)
+
+
+
+
 
 ## A4988
 
@@ -60,6 +88,8 @@ Você pode encontrar diversos drivers no site da Robocore: [Robocore][Robocore_p
 
 
 [Robocore_NEMA_page]: https://www.robocore.net/loja/busca/NEMA
+
+[funciona_motor_youtube]: https://youtu.be/VDXyA_20gs0
 
 [ponteH_youtubepage]: https://youtu.be/wHr3JmXi_Ts
 [ponteH_tutorialpage]: https://www.filipeflop.com/blog/motor-dc-arduino-ponte-h-l298n/
