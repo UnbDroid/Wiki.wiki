@@ -60,7 +60,7 @@ Abra o exemplo "_Blink_".
 
 ## Monitor Serial
 
-## Resistores de push-up e push-down
+## Resistores de pull-up e pull-down
 
 ## Map
 
