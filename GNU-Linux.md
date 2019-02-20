@@ -16,3 +16,28 @@ Existem várias versões de Sistemas Operacionais baseadas no GNU/Linux, dentre 
 * Ubuntu - Baseado no Debian, também busca um foco no usuário
 * Kali - Foco em testes de Hacking
 
+# Organização do GNU/Linux
+
+Sistemas Operacionais baseados no kernel Linux lidam com arquivos utilizando uma árvore para representar os diretórios, sendo a raiz principal o diretório '/'. No gnu/linux tudo é analisado como se fosse um arquivo, mesmo diretórios ou periféricos como o mouse e teclado, eles são todos organizados na árvore da seguinte forma:
+* / -> Diretório raiz
+* /bin -> Programas simples que importam a funcionalidade mínima do SO
+* /boot -> Arquivos e programas necessários para o boot do SO
+* /cdrom -> Local utilizado para "montar" cd's de leitura ótica
+* /dev -> Armazena os arquivos que representam o hardware do PC
+* /etc -> Diversos códigos e arquivos que não faziam sentido em outro local (/etc/shadow contem as senhas dos usuários de forma criptografada :) )
+* /home -> Diretório que contém os diretórios dos diferentes usuários do PC
+* /lib -> Bibliotecas utilizadas pelo sistema
+* /lost+found -> Agrupa arquivos não referenciados pelo Sistema Operacional encontrados durante uma rotina de reparação
+* /media -> Periféricos multimídia removíveis
+* /mnt -> Periféricos "montados" pelo usuário
+* /opt -> Programas opcionais agrupam suas "packages" aqui (Exemplo: ROS)
+* /proc -> Contém informações sobre o estado do sistema
+* /root -> Diretório princial do super-usuário
+* /run -> 
+* /sbin ->
+* /snap ->
+* /srv ->
+* /sys ->
+* /tmp ->
+* /usr ->
+* /var -> 
