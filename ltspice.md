@@ -16,6 +16,8 @@ Como qualquer programa, o LTspice possui [atalhos][atalhos_page] do teclado que 
 * Para editar as atribuições de um componente é só clicar com o _botão direito do mouse_ em cima dele.
 * * É possível selecionar modelos já descritos no programa clicando no botão _selecionar componente_.
 
+## Simulação
+
 [official_page]:https://www.analog.com/en/design-center/design-tools-and-calculators/ltspice-simulator.html
 [ltspicelogo_page]:http://kevinz.sdf.org/hope/labs/simulation/lt_logo.png
 [atalhos_page]:https://www.analog.com/media/en/simulation-models/spice-models/LTspice_ShortcutFlyer.pdf?modelType=spice-models
