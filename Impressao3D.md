@@ -1,7 +1,7 @@
 
 ![][impressao3d_logo]
 
-## Introdução
+# Introdução
 
 A impressão 3D é bastante utilizada para prototipação rápida pois é facil de manipular, tem um baixo custo, possui boa precisão e as peças tem uma boa resistência mecânica.
 
@@ -12,7 +12,7 @@ Existem diferentes tipos de materiais, tais como:
 
 Há diversos sites falando sobre cada um
 
-## O necessário para instalar e usar.
+# O necessário para instalar e usar.
 
 #### Pronterface
 
@@ -35,6 +35,13 @@ Existem diversas opções no link acima. Escolha a versão **ORIGINAL PRUSA I3 M
 
 
 
+# Links e videos interessantes
+
+* [Timelapse][youtube_timelapse]
+
+
+
+[youtube_timelapse]: https://youtu.be/gJUlzVLmhSk
 [impressao3d_logo]: https://www.usintek.com.br/imagens/informacoes/especializada-impressao-3d-03.jpg
 [prusa3ddownloads_page]: https://www.prusa3d.com/drivers/
 [prusa3ddownloadwindows_page]: http://prusa3dprinters.vshcdn.net/downloads/drivers/prusa3d_win_2_2_2.exe
