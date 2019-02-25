@@ -33,7 +33,7 @@ A missão não é refazer os tutoriais, mas coletar os links confiáveis, expô-
   * [ ] Sensor de infravermelho
   * [X] [Driver de motor de passo][driver_stepmotor_page]
 * Outros
-  * [X] Lojas de componentes
+  * [X] [Lojas de componentes][Lojas_page]
 
 
 
