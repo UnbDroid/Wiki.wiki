@@ -12,7 +12,7 @@ A missão não é refazer os tutoriais, mas coletar os links confiáveis, expô-
   * [X] [Simulação de Circuitos][Simulacao_page]
   * [ ] [Projeto PCB][ProjetoPCB_page]
   * [X] [Fabricação PCB][FabricacaoPCB_page]
-  * [ ] [Soldagem Eletrônica][Soldagem_page]
+  * [X] [Soldagem Eletrônica][Soldagem_page]
 * Mecânicos
   * [X] [Modelagem 3D][Modelagem3D_page]
   * [X] [Impressão 3D][Impressao3D_page]
@@ -32,6 +32,8 @@ A missão não é refazer os tutoriais, mas coletar os links confiáveis, expô-
   * [ ] Toque
   * [ ] Sensor de infravermelho
   * [X] [Driver de motor de passo][driver_stepmotor_page]
+* Outros
+  * [X] Lojas de componentes
 
 
 
@@ -53,5 +55,6 @@ A missão não é refazer os tutoriais, mas coletar os links confiáveis, expô-
 [BeagleBone_page]: https://github.com/UnbDroid/Wiki/wiki/BeagleBone
 [ROS_page]: https://github.com/UnbDroid/Wiki/wiki/ROS
 [VREP_page]: https://github.com/UnbDroid/Wiki/wiki/VREP
+[Lojas_page]: https://github.com/UnbDroid/Wiki/wiki/Lojas
 
 [driver_stepmotor_page]: https://github.com/UnbDroid/Wiki/wiki/MotorDePassoDriver
