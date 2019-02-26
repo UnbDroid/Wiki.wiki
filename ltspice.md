@@ -33,7 +33,7 @@ Como qualquer programa, o LTspice possui [atalhos][atalhos_page] do teclado que 
 * * `AC Analysis:` Para circuitos com fonte AC, disponibiliza a resposta em frequência do circuito.
 * * `Noise:` Disponibiliza resposta de som para circuitos amplificadores.
 * * `DC Transfer:` Para circuitos DC, disponibiliza a função de transferência.
-* * O comando `step param` é usado para saber algum parâmetro do circuito quando o valor de algum componente é variável.
+* * O comando `step param` é usado para saber algum parâmetro do circuito quando o valor de algum componente é variável, mas para utilizá-lo é preciso colocar outra simulação junto.
 * * * Modifique o valor do componente que se deseja mudar os valores e coloque _{U}_. ~Pode-se colocar qualquer letra no lugar do U~.
 * * * Deve-se clicar em _Edit->SPICE Directive'S'_.
 * * * Escrever _.step param_ e dar _OK_.
