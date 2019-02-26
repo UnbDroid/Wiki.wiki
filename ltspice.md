@@ -16,6 +16,13 @@ Como qualquer programa, o LTspice possui [atalhos][atalhos_page] do teclado que 
 * Para editar as atribuições de um componente é só clicar com o _botão direito do mouse_ em cima dele.
 * * É possível selecionar modelos já descritos no programa clicando no botão _selecionar componente_.
 
+### Novos componentes
+
+* Para adicionar novos componentes ao LTspice, primeiramente baixe o componente que se deseja baixar.
+* Vá até a pasta onde o programa foi baixado em seu computador _C:\Program Files\LTC\LTspiceXVII_.
+* Entre na pasta _C:\Program Files\LTC\LTspiceXVII\lib\sym_ e cole o componente baixado nessa pasta.
+* O componente aparecerá automaticamente no programa.
+ 
 ## Simulação
 
 * Para simular você deve clicar em _Edit->SPICE Analysis_ e escolher a opção adequada ao seu circuito.
@@ -26,6 +33,11 @@ Como qualquer programa, o LTspice possui [atalhos][atalhos_page] do teclado que 
 * * `AC Analysis:` Para circuitos com fonte AC, disponibiliza a resposta em frequência do circuito.
 * * `Noise:` Disponibiliza resposta de som para circuitos amplificadores.
 * * `DC Transfer:` Para circuitos DC, disponibiliza a função de transferência.
+* * O comando `step param` é usado para saber algum parâmetro do circuito quando o valor de algum componente é variável.
+* * * Modifique o valor do componente que se deseja mudar os valores e coloque _{U}_. ~Pode-se colocar qualquer letra no lugar do U~.
+* * * Deve-se clicar em _Edit->SPICE Directive'S'_.
+* * * Escrever _.step param_ e dar _OK_.
+* * * Clicar como botão direito em cima do _.step param_ e editar os parâmetros, no _name of parameter to sweep_ deve-se colocar _U_ ~ou a letra que você colocou em dentro das chaves~.
 * Para a executar a simulação clique em _Simulate->Run_.
 * **Comandos para visualização dos gráficos decorrentes das simulações.**
 * * Para visualizar a corrente clique com o _botão esquerdo do mouse_ em cima de um componente.
