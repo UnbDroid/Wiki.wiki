@@ -39,10 +39,11 @@ Como qualquer programa, o LTspice possui [atalhos][atalhos_page] do teclado que 
 * * * Escrever _.step param_ e dar _OK_.
 * * * Clicar como botão direito em cima do _.step param_ e editar os parâmetros, no _name of parameter to sweep_ deve-se colocar _U_ ~ou a letra que você colocou em dentro das chaves~.
 * Para a executar a simulação clique em _Simulate->Run_.
-* **Comandos para visualização dos gráficos decorrentes das simulações.**
-* * Para visualizar a corrente clique com o _botão esquerdo do mouse_ em cima de um componente.
-* * Para visualizar a tensão de um nó clique com o _botão esquerdo do mouse_ em cima de um nó.
-* * Para visualizar a potencial aperte _Alt_ e clique com o _botão esquerdo do mouse_ em cima de um componente.
+
+### Comandos para visualização dos gráficos decorrentes das simulações.
+* Para visualizar a corrente clique com o _botão esquerdo do mouse_ em cima de um componente.
+* Para visualizar a tensão de um nó clique com o _botão esquerdo do mouse_ em cima de um nó.
+* Para visualizar a potencial aperte _Alt_ e clique com o _botão esquerdo do mouse_ em cima de um componente.
 
 [official_page]:https://www.analog.com/en/design-center/design-tools-and-calculators/ltspice-simulator.html
 [ltspicelogo_page]:http://kevinz.sdf.org/hope/labs/simulation/lt_logo.png
