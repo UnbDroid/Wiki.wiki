@@ -1,16 +1,16 @@
 # Lojas e localizações
-|                       Loja                            |     Cidade     |  UF  |
-| :---------------------------------------------------: | :------------: | :--: |
-|           [HUInfinito](www.huinfinito.com.br)         |    Brasília    |  DF  |
-|                [TDTEC](www.tdtec.com.br)              |    Brasília    |  DF  |
-|              [Contato](www.contatopro.com.br)         |    Brasília    |  DF  |
-| [Tech Sul Eletrônicos](techsuleletronicos.com.br)     |    Guará II    |  DF  |
-|           [ADRobótica](www.adrobotica.com)            |       Palmas   |  TO  |
-| [Arduino & eletrônica](www.arduinoeeletronica.com.br) |   João Pessoa  |  PB  | 
-|           [Eletrogate](www.eletrogate.com)            | Belo Horizonte |  MG  |
-|            [Eletrodex](www.eletrodex.com.br)          |     Barroso    |  MG  |
-|                [Opoen](www.opoen.com.br)              |    São Paulo   |  SP  |
-|     [Eta Equipamentos](www.etaequipamentos.com.br)    |    São Paulo   |  SP  |
-|    [Bau da eletrônica](www.baudaeletronica.com.br/)   |    Guarulhos   |  SP  |
-|           [FilipeFlop](www.filipeflop.com)            |  Florianópolis |  SC  |
-|           [Usina Info](www.usinainfo.com.br)          |   Santo Ângelo |  RS  |
+|                       Loja                                    |     Cidade     |  UF  |
+| :-----------------------------------------------------------: | :------------: | :--: |
+|           [HUInfinito](https://www.huinfinito.com.br)         |    Brasília    |  DF  |
+|                [TDTEC](https://www.tdtec.com.br)              |    Brasília    |  DF  |
+|              [Contato](https://www.contatopro.com.br)         |    Brasília    |  DF  |
+| [Tech Sul Eletrônicos](https://techsuleletronicos.com.br)     |    Guará II    |  DF  |
+|           [ADRobótica](https://www.adrobotica.com)            |       Palmas   |  TO  |
+| [Arduino & eletrônica](https://www.arduinoeeletronica.com.br) |   João Pessoa  |  PB  | 
+|           [Eletrogate](https://www.eletrogate.com)            | Belo Horizonte |  MG  |
+|            [Eletrodex](https://www.eletrodex.com.br)          |     Barroso    |  MG  |
+|                [Opoen](https://www.opoen.com.br)              |    São Paulo   |  SP  |
+|     [Eta Equipamentos](https://www.etaequipamentos.com.br)    |    São Paulo   |  SP  |
+|    [Bau da eletrônica](https://www.baudaeletronica.com.br/)   |    Guarulhos   |  SP  |
+|           [FilipeFlop](https://www.filipeflop.com)            |  Florianópolis |  SC  |
+|           [Usina Info](https://www.usinainfo.com.br)          |   Santo Ângelo |  RS  |
