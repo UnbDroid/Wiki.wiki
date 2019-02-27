@@ -18,7 +18,7 @@ A missão não é refazer os tutoriais, mas coletar os links confiáveis, expô-
   * [X] [Impressão 3D][Impressao3D_page]
   * [ ] [Fresadora][Fresadora_page]
 * Programação
-  * [ ] [GNU Linux][GNULinux_page]
+  * [ ] [GNU Linux][OpenCV_page]
   * [X] [OpenCV][OpenCV_page]
   * [X] [Arduino][Arduino_page]
   * [ ] [Raspberry Pi][RaspberryPI_page]
