@@ -33,8 +33,11 @@ No terminal, digite "sudo apt-get install python-opencv" e espere a instalação
 
 #### Links extras sobre instalação
 [Instalação no Linux com Python][install_lin_py]
+
 [Instalação com comando pip do Python (tanto para windows quanto para linux)][install_py_pip]
+
 [Instalação em Windows, Ubuntu, Red Hat, CentOS 7, macOS e Raspberry Pi][mult_install]
+
 
 [unb_page]:http://www.unb.br/
 [matriculawebpvc_page]:https://matriculaweb.unb.br/graduacao/disciplina.aspx?cod=117595
