@@ -13,7 +13,7 @@ Segue um tutorial de como baixar um terminal do linux no Windows 10 que o própr
 2. Atualização e segurança
 3. Para desenvolvedores
 4. Habilite a caixa "Modo de desenvolvedor" e confirme a ativação do modo
-5. Busque na barra de tarefas "Ativar ou desativas recursos do Windows"
+5. Busque na barra de tarefas "Ativar ou desativar recursos do Windows"
 6. Habilite a caixa "Subsistema do Windows para Linux"
 7. Busque na barra de tarefas "bash", será aberto um terminal e siga com as instruções para download que aparecerem
    1. Caso nenhuma instrução para download apareça, baixe o aplicativo utilizando este [link][micro_page] 
