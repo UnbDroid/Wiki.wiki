@@ -124,3 +124,9 @@ Acho que a mais usada é a BASH (Bourne Again SHell).
 Importante: #!/bin/sh (Pode ser usado para outros tipos de programas, por exemplo python)
 
 Terminais virtuais (ctrl + alt + Fx, 1<=x<=7)
+
+# Dicas gerais
+
+alt+tab (alt+')
+ctrl+shift+c ou ctrl+shift+v para copiar e colar no terminal
+ctrl+shift+t para abrir uma aba do terminal
