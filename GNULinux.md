@@ -41,3 +41,25 @@ Sistemas Operacionais baseados no kernel Linux lidam com arquivos utilizando uma
 * /tmp ->
 * /usr ->
 * /var -> 
+
+# CLI vs GUI
+
+# Comandos básicos
+
+# Arquivos, permissões e links
+
+# Input e Output
+
+# Pipe, more, less, grep (filtros), sort
+
+# Variáveis do ambiente
+
+# Configurações de usuário (.bashrc)
+
+# Comunicação
+
+# Processos
+
+# Editores nativos
+
+# Shell
