@@ -19,6 +19,7 @@ A missão não é refazer os tutoriais, mas coletar os links confiáveis, expô-
   * [ ] [Fresadora][Fresadora_page]
 * Programação
   * [ ] [GNU/Linux](https://github.com/UnbDroid/Wiki/wiki/GNULinux)
+  * [X] [Linux no Windows][bash_page]
   * [X] [OpenCV][OpenCV_page]
   * [X] [Arduino][Arduino_page]
   * [ ] [Raspberry Pi][RaspberryPI_page]
@@ -56,5 +57,6 @@ A missão não é refazer os tutoriais, mas coletar os links confiáveis, expô-
 [ROS_page]: https://github.com/UnbDroid/Wiki/wiki/ROS
 [VREP_page]: https://github.com/UnbDroid/Wiki/wiki/VREP
 [Lojas_page]: https://github.com/UnbDroid/Wiki/wiki/Lojas
+[bash_page]: https://github.com/UnbDroid/Wiki/wiki/Linux-no-windows
 
 [driver_stepmotor_page]: https://github.com/UnbDroid/Wiki/wiki/MotorDePassoDriver
