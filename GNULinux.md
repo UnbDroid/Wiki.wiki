@@ -33,33 +33,94 @@ Sistemas Operacionais baseados no kernel Linux lidam com arquivos utilizando uma
 * /opt -> Programas opcionais agrupam suas "packages" aqui (Exemplo: ROS)
 * /proc -> Contém informações sobre o estado do sistema
 * /root -> Diretório princial do super-usuário
-* /run -> 
-* /sbin ->
-* /snap ->
-* /srv ->
-* /sys ->
-* /tmp ->
-* /usr ->
-* /var -> 
+* /run -> Guarda informações de runtime
+* /sbin -> Mesma coisa que bin, mas para comandos que precisam de autorização do super usuário
+* /srv -> Utilizados para guardar arquivos que devem ser disponibilizados por servidor
+* /sys -> Parecido com /proc, mas contém informações sobre o sistema
+* /tmp -> Arquivos temporários (Ex: Downloads que você só quer ver)
+* /usr -> Programas dos usuários, não necessários para o básico do SO
+* /var -> Guarda arquivos variáveis que são utilizados ao longo do uso do sistema
+
+Para saber mais [acesse a página da wikipédia sobre isso](https://en.wikipedia.org/wiki/Filesystem_Hierarchy_Standard).
 
 # CLI vs GUI
 
+Basicamente: Graphical User Interface: Fácil de usar, Command Line Interface: Poderosa
+
 # Comandos básicos
+
+* pwd -> Print Working Directory
+* cd -> Change Directory (. .. / ~)
+* ls -> LiSt
+* cat -> ConcAtenaTe
+* rm -> ReMove
+* rmdir -> ReMove DIRectory
+* mv -> MoVe
+* mkdir -> MaKe DIRectory
+* man -> MANual
+* history -> HISTORY
+* clear -> CLEAR
+* apt/ apt-get -> packet manager (EE: sl)
 
 # Arquivos, permissões e links
 
+Como dito, tudo no linux é analisado como arquivo, e para acessar e modificar determinados arquivos precisa-se de permissão.
+
+links são representações de arquivos em outros locais.
+
 # Input e Output
+
+Para output > (>> concatena) (2> erro output)
+Para input <
 
 # Pipe, more, less, grep (filtros), sort
 
+pipe = |
+grep = Filtragem
+Sort
+
 # Variáveis do ambiente
+
+Variáveis guardam informações sobre o ambiente onde o usuário se encontra, as mais importantes são:
+* PATH
+* USER
+* HOME
+
+Comandos:
+* env
 
 # Configurações de usuário (.bashrc)
 
+.bashrc é um arquivo que guarda as configurações de sessões SHELL do usuário, pode-se modificar esse arquivo para alterar configurações básicas do usuário.
+
 # Comunicação
+
+* ssh -> Secure SHell
+* ping
+* telnet
+
+Easter egg: 
+telnet towel.blinkenlights.nl
 
 # Processos
 
+* ps aux
+* top
+* kill
+
+* &
+* fg
+* bg
+
 # Editores nativos
 
+vi e nano
+
 # Shell
+
+Shell é a casca do SO, permite que o usuário tenha uma relação direta com ele.
+Acho que a mais usada é a BASH (Bourne Again SHell).
+
+Importante: #!/bin/sh (Pode ser usado para outros tipos de programas, por exemplo python)
+
+Terminais virtuais (ctrl + alt + Fx, 1<=x<=7)
