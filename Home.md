@@ -26,6 +26,7 @@ A missão não é refazer os tutoriais, mas coletar os links confiáveis, expô-
   * [ ] [BeagleBone][BeagleBone_page]
   * [ ] [ROS][ROS_page]
   * [ ] [V-REP][VREP_page]
+  * [X] [Lego Mindstorm][lego_page]
 * Drivers e módulos
   * [ ] Sensor US
   * [ ] Sensor de cor
@@ -58,5 +59,6 @@ A missão não é refazer os tutoriais, mas coletar os links confiáveis, expô-
 [VREP_page]: https://github.com/UnbDroid/Wiki/wiki/VREP
 [Lojas_page]: https://github.com/UnbDroid/Wiki/wiki/Lojas
 [bash_page]: https://github.com/UnbDroid/Wiki/wiki/Linux-no-windows
+[lego_page]: https://github.com/UnbDroid/Wiki/wiki/lego
 
 [driver_stepmotor_page]: https://github.com/UnbDroid/Wiki/wiki/MotorDePassoDriver
