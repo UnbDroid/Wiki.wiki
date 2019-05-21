@@ -26,7 +26,6 @@ A missão não é refazer os tutoriais, mas coletar os links confiáveis, expô-
   * [ ] [BeagleBone][BeagleBone_page]
   * [ ] [ROS][ROS_page]
   * [ ] [V-REP][VREP_page]
-  * [X] [Lego Mindstorm][lego_page]
 * Drivers e módulos
   * [ ] Sensor US
   * [ ] Sensor de cor
