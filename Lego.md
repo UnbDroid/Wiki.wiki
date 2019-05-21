@@ -40,5 +40,5 @@ scp codigo.py robot@endereço_ip:~/nome_pasta_brick
 
 # Documentação do python para o ev3
 * https://ev3dev-lang.readthedocs.io/projects/python-ev3dev/en/ev3dev-stretch/index.html
-* https://sites.google.com/site/ev3devpython/learn_ev3_python/using-motors 
+* https://sites.google.com/site/ev3devpython/learn_ev3_python
 
