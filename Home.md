@@ -6,26 +6,26 @@ A missão não é refazer os tutoriais, mas coletar os links confiáveis, expô-
 * Comunicação
   * [X] [Photoshop][Photoshop_page]
   * [X] [Illustrator][Illustrator_page]
-  * [ ] [Fotografia][Fotografia_page]
-  * [ ] [Filmagem][Filmagem_page]
+  * [ ] Fotografia
+  * [ ] Filmagem
 * Circuitos e placas
   * [X] [Simulação de Circuitos][Simulacao_page]
-  * [ ] [Projeto PCB][ProjetoPCB_page]
+  * [X] [Projeto PCB][ProjetoPCB_page]
   * [X] [Fabricação PCB][FabricacaoPCB_page]
   * [X] [Soldagem Eletrônica][Soldagem_page]
 * Mecânicos
   * [X] [Modelagem 3D][Modelagem3D_page]
   * [X] [Impressão 3D][Impressao3D_page]
-  * [ ] [Fresadora][Fresadora_page]
+  * [ ] Fresadora
 * Programação
-  * [ ] [GNU/Linux](https://github.com/UnbDroid/Wiki/wiki/GNULinux)
+  * [X] [GNU/Linux](https://github.com/UnbDroid/Wiki/wiki/GNULinux)
   * [X] [Linux no Windows][bash_page]
   * [X] [OpenCV][OpenCV_page]
   * [X] [Arduino][Arduino_page]
-  * [ ] [Raspberry Pi][RaspberryPI_page]
-  * [ ] [BeagleBone][BeagleBone_page]
-  * [ ] [ROS][ROS_page]
-  * [ ] [V-REP][VREP_page]
+  * [X] [Raspberry Pi][RaspberryPI_page]
+  * [ ] BeagleBone
+  * [ ] ROS
+  * [ ] V-REP
 * Drivers e módulos
   * [ ] Sensor US
   * [ ] Sensor de cor
