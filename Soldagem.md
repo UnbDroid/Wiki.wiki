@@ -15,6 +15,8 @@ Veja o vídeo que ensina o básico de soldagem eletrônica. O objetivo do vídeo
 
 * [Básico de soldagem][basico_page]
 
+![][soldar_facil_img]
+
 ***
 
 ## Fio de solda
@@ -35,7 +37,7 @@ Existem fios de solda que se vêm sem chumbo, mas normalmente são mais caros. N
 
 A composição 63/37 dessa liga é justamente porque é que com essa razão tem-se uma mistura eutética, com a menor temperatura de fusão como se pode ver no diagrama de fase na imagem abaixo.
 
-**************** Colocar imagem do diagrama de fase **************
+![][diagrama_img]
 
 As temperaturas de fusão dos elementos
 
@@ -171,6 +173,8 @@ Todo o processo de soldagem pode ser feito manualmente, e pra hobbistas geralmen
 
 [falha_componentes_page]: https://eletronicaqui.com/2018/08/componente-eletronico/?fbclid=IwAR0aYiYKnpV-basVvhhvyVqm8tHiZzsj-Mph9jXZHhEdI5bwg_BXx_U-88c
 
+[soldar_facil_img]: https://raw.githubusercontent.com/UnbDroid/Wiki/master/img/CircuitosEPlacas/SoldagemEletronica/SoldaEFacil.png
+[diagrama_img]: https://raw.githubusercontent.com/UnbDroid/Wiki/master/img/CircuitosEPlacas/SoldagemEletronica/DiagramaEstanhoChumbo.gif
 [fluxo_solda_img]: https://www.pares.com.br/2319-large_default/pasta-para-solda-110g.jpg
 [pasta_solda_img]: https://www.clubedohardware.com.br/applications/core/interface/imageproxy/imageproxy.php?img=http%3A%2F%2Fstore.curiousinventor.com%2Fmedia%2Fimages%2Fguides%2Fsmt%2Fpaste_30x2.jpg%3F1248413484&key=b48b166cd7ff6b835cef12d994549c592ea91829ee84c8167b00d0268a0602c8
 [smd_soldering_page]: https://youtu.be/BvhE16vBfX4
