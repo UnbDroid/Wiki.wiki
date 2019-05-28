@@ -22,6 +22,8 @@ Existe uma disciplina na [Universidade de Brasília][unb_page] chamada [Princíp
 
 [Identificação de biscoitos][biscoitos_page]
 
+[Carro autonomo][car_autonomo_page]
+
 ## Como instalar
 #### Usando linguagem Python no Windows
 Entre no prompt de comando (pesquise cmd no menu iniciar) e navegue até a pasta em que seu python está instalado.
@@ -46,6 +48,7 @@ No terminal, digite "sudo apt-get install python-opencv" e espere a instalação
 [gitwiki_page]:https://github.com/opencv/opencv/wiki
 [documentation_page]:https://docs.opencv.org/
 [biscoitos_page]: https://www.embarcados.com.br/aplicacao-de-visao-computacional-com-opencv/
+[car_autonomo_page]: https://youtu.be/BBwEF6WBUQs
 [install_lin_py]:https://docs.opencv.org/3.4/d2/de6/tutorial_py_setup_in_ubuntu.html?fbclid=IwAR3KieBLvn94dM_MPkNBIEIDPGgHCsIKz6Fkpw1qMnUat05sRreKLQ5vZ2g
 [install_py_pip]:https://www.scivision.co/install-opencv-python-windows/?fbclid=IwAR3CkbLU5fq4Tx4F3ZQO0h3JxgthFsMBwUgW0AbUNgR8QTOsBWn0n-JJzaY
 [mult_install]:https://www.learnopencv.com/opencv-installation-on-ubuntu-macos-windows-and-raspberry-pi/?fbclid=IwAR1P9plXe0abLG_QtkRKuhbEOONQJwC72sjDKrH6GcKVAyUUt-G7rG2OZ6Y#opencv-windows
