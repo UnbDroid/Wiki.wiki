@@ -12,5 +12,6 @@
 |                [Opoen](https://www.opoen.com.br)              |    São Paulo   |  SP  |
 |     [Eta Equipamentos](https://www.etaequipamentos.com.br)    |    São Paulo   |  SP  |
 |    [Bau da eletrônica](https://www.baudaeletronica.com.br/)   |    Guarulhos   |  SP  |
+|             [RoboCore](https://www.robocore.net/loja)         | Sao Caetano do Sul |  SP  |
 |           [FilipeFlop](https://www.filipeflop.com)            |  Florianópolis |  SC  |
 |           [Usina Info](https://www.usinainfo.com.br)          |   Santo Ângelo |  RS  |
