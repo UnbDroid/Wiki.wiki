@@ -153,13 +153,13 @@ Todo o processo de soldagem pode ser feito manualmente, e pra hobbistas geralmen
 
 
 
-[altana_tubes_solda_page]: https://www.altanatubes.com.br/webstore/?c=103&t=Soldas-e-afins
-[fio_de_solda_img]: http://eloscimento.com.br/ps16/11264/estanho-em-fio-tubinho-63-37-4m-foxlux.jpg
+
 [basico_page]: https://youtu.be/4hDtz2X88yA
+[altana_tubes_solda_page]: https://www.altanatubes.com.br/webstore/?c=103&t=Soldas-e-afins
 
 [cuidado_chumbo_page]: https://www.infoescola.com/saude/intoxicacao-por-chumbo/
 
-[molhabilidade_img]: http://www.alfaconnection.pro.br/images/FQM010111b.gif
+
 [agua_panela_page]: https://youtu.be/Nh5kTZ-lsBA
 
 [huinfinito_page]: https://www.huinfinito.com.br/soldas/618-rolo-de-estanho-para-solda-cobix-500g.html
@@ -173,10 +173,12 @@ Todo o processo de soldagem pode ser feito manualmente, e pra hobbistas geralmen
 
 [falha_componentes_page]: https://eletronicaqui.com/2018/08/componente-eletronico/?fbclid=IwAR0aYiYKnpV-basVvhhvyVqm8tHiZzsj-Mph9jXZHhEdI5bwg_BXx_U-88c
 
-[soldar_facil_img]: https://raw.githubusercontent.com/UnbDroid/Wiki/master/img/CircuitosEPlacas/SoldagemEletronica/SoldaEFacil.png
-[diagrama_img]: https://raw.githubusercontent.com/UnbDroid/Wiki/master/img/CircuitosEPlacas/SoldagemEletronica/DiagramaEstanhoChumbo.gif
-[fluxo_solda_img]: https://www.pares.com.br/2319-large_default/pasta-para-solda-110g.jpg
-[pasta_solda_img]: https://www.clubedohardware.com.br/applications/core/interface/imageproxy/imageproxy.php?img=http%3A%2F%2Fstore.curiousinventor.com%2Fmedia%2Fimages%2Fguides%2Fsmt%2Fpaste_30x2.jpg%3F1248413484&key=b48b166cd7ff6b835cef12d994549c592ea91829ee84c8167b00d0268a0602c8
+[soldar_facil_img]: https://raw.githubusercontent.com/UnbDroid/Wiki/master/img/CircuitosEPlacas/SoldagemEletronica/2_SoldaEFacil.png
+[fio_de_solda_img]: https://raw.githubusercontent.com/UnbDroid/Wiki/master/img/CircuitosEPlacas/SoldagemEletronica/3_fio_solda.jpg
+[diagrama_img]: https://raw.githubusercontent.com/UnbDroid/Wiki/master/img/CircuitosEPlacas/SoldagemEletronica/4_DiagramaEstanhoChumbo.gif
+[molhabilidade_img]: https://raw.githubusercontent.com/UnbDroid/Wiki/master/img/CircuitosEPlacas/SoldagemEletronica/5_molhabilidade.gif
+[fluxo_solda_img]: https://raw.githubusercontent.com/UnbDroid/Wiki/master/img/CircuitosEPlacas/SoldagemEletronica/6_fluxo.jpg
+[pasta_solda_img]: https://raw.githubusercontent.com/UnbDroid/Wiki/master/img/CircuitosEPlacas/SoldagemEletronica/7_pasta_solda.jpeg
 [smd_soldering_page]: https://youtu.be/BvhE16vBfX4
 
 [androkavo_page]: https://www.youtube.com/channel/UCKDfmGeSKmwP6SdGDHhu6hg
