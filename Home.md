@@ -29,7 +29,7 @@ A missão não é refazer os tutoriais, mas coletar os links confiáveis, expô-
 * Drivers e módulos
   * [ ] Sensor US
   * [ ] Sensor de cor
-  * [ ] IMU
+  * [X] [IMU][imu_page]
   * [ ] Toque
   * [ ] Sensor de infravermelho
   * [X] [Driver de motor de passo][driver_stepmotor_page]
@@ -59,5 +59,5 @@ A missão não é refazer os tutoriais, mas coletar os links confiáveis, expô-
 [Lojas_page]: https://github.com/UnbDroid/Wiki/wiki/Lojas
 [bash_page]: https://github.com/UnbDroid/Wiki/wiki/Linux-no-windows
 [lego_page]: https://github.com/UnbDroid/Wiki/wiki/lego
-
+[imu_page]: https://github.com/UnbDroid/Wiki/wiki/IMU
 [driver_stepmotor_page]: https://github.com/UnbDroid/Wiki/wiki/MotorDePassoDriver
