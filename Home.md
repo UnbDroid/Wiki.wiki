@@ -6,7 +6,7 @@ A missão não é refazer os tutoriais, mas coletar os links confiáveis, expô-
 * Comunicação
   * [X] [Photoshop][Photoshop_page]
   * [X] [Illustrator][Illustrator_page]
-  * [ ] [Fotografia][fotografia_page]
+  * [X] [Fotografia][fotografia_page]
   * [ ] Filmagem
 * Circuitos e placas
   * [X] [Simulação de Circuitos][Simulacao_page]
@@ -14,9 +14,13 @@ A missão não é refazer os tutoriais, mas coletar os links confiáveis, expô-
   * [X] [Fabricação PCB][FabricacaoPCB_page]
   * [X] [Soldagem Eletrônica][Soldagem_page]
 * Mecânicos
+  * [X] [Sistema Métrico e Imperial][sistemas_page]
   * [X] [Modelagem 3D][Modelagem3D_page]
   * [X] [Impressão 3D][Impressao3D_page]
-  * [ ] Fresadora
+  * [X] [Brocas][brocas_page]
+  * [X] [Parafusos e Roscas][parafusos_page]
+  * [ ] Torneamento
+  * [ ] Fresamento
 * Programação
   * [X] [GNU/Linux](https://github.com/UnbDroid/Wiki/wiki/GNULinux)
   * [X] [Linux no Windows][bash_page]
@@ -62,3 +66,6 @@ A missão não é refazer os tutoriais, mas coletar os links confiáveis, expô-
 [imu_page]: https://github.com/UnbDroid/Wiki/wiki/IMU
 [driver_stepmotor_page]: https://github.com/UnbDroid/Wiki/wiki/MotorDePassoDriver
 [fotografia_page]: https://github.com/UnbDroid/Wiki/wiki/Fotografia
+[parafusos_page]: https://github.com/UnbDroid/Wiki/wiki/Parafusos-e-roscas
+[sistemas_page]: https://github.com/UnbDroid/Wiki/wiki/Sistema-m%C3%A9trico-e-imperial
+[brocas_page]: https://github.com/UnbDroid/Wiki/wiki/Brocas
